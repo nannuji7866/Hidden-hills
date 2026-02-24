@@ -1,0 +1,5 @@
+{
+  "name": "Hidden Hills Homestay",
+  "description": "A premium mountain homestay and bike rental service in Chamba, Himachal Pradesh.",
+  "requestFramePermissions": ["geolocation"]
+}
